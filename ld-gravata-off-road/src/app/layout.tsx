@@ -25,7 +25,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <Link href="/sobre">Sobre</Link>
             <Link href="/servicos">Serviços</Link>
             <Link href="/precos">Preços</Link>
-            <Link href="/contato">Contato</Link>
+            <Link href="/contatos">Contato</Link>
           </nav>
         </header>
         <main className="main">{children}</main>
